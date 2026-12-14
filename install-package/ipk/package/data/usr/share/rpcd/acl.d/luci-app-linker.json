@@ -2,13 +2,24 @@
 	"luci-app-linker": {
 		"description": "Grant access to LuCI app linker",
 		"read": {
+			"ubus": {
+				"file": [ "read", "stat", "list", "exec" ]
+			},
 			"file": {
-				"/etc/init.d/linker": [ "exec" ]
+				"/etc/init.d/linker": [ "read", "exec" ],
+				"/bin/sh": [ "exec" ],
+				"/usr/bin/linker/configs/*": [ "read" ],
+				"/usr/bin/linker/logs/*": [ "read", "list" ]
 			}
 		},
 		"write": {
+			"ubus": {
+				"file": [ "write", "exec" ]
+			},
 			"file": {
-				"/etc/init.d/linker": [ "exec" ]
+				"/etc/init.d/linker": [ "exec" ],
+				"/bin/sh": [ "exec" ],
+				"/usr/bin/linker/configs/*": [ "write" ]
 			}
 		}
 	}
