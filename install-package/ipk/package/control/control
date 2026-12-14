@@ -6,6 +6,6 @@ Section: net
 Source: https://github.com/snltty/linker
 License: GPL-2.0
 Priority: optional
-Depends: libc, procd, luci-base, rpcd, ucode
+Depends: libc, procd, luci-base, rpcd, rpcd-mod-file, ucode
 Recommends: zlib, bash, iptables, kmod-tun, ip-full, kmod-ipt-nat, libstdcpp, libopenssl, libopenssl-legacy
 Description: A NAT transfer, Virtual Private Network, P2P Tunnel

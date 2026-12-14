@@ -11,6 +11,7 @@ depend = libc
 depend = procd
 depend = luci-base
 depend = rpcd
+depend = rpcd-mod-file
 depend = ucode
 depend = zlib
 depend = bash
